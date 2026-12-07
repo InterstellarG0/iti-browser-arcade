@@ -1,5 +1,12 @@
 # ITI Browser Arcade changelog
 
+## v0.3.2 — 2026-12-07
+
+- Updated the Interstellar Ants card to reflect the developer page’s standalone HTML instructions and removed the stale Run game instruction.
+- Documented the Open Victor Zulu takedown notice and Skate 3’s own-copy requirement in the review list.
+- Added documented PolyTrack touch controls and Halo CE Mobile gamepad, touch and split-screen support.
+- Documented Diablo Web’s first-play download, touch controls and experimental online setup.
+
 ## v0.3.1 — 2026-11-24
 
 - Added patch notes to the live arcade and linked the GitHub changelog.
