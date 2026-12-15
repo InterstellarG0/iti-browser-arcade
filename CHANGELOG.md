@@ -1,5 +1,9 @@
 # ITI Browser Arcade changelog
 
+## v0.3.2 — 2026-12-14
+
+- Replaced the War Brokers itch.io destination with https://warbrokers.io/signin.php and noted the sign-in step on its card. Gameplay not independently retested.
+
 ## v0.3.1 — 2026-11-24
 
 - Added patch notes to the live arcade and linked the GitHub changelog.
