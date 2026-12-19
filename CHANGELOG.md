@@ -1,5 +1,10 @@
 # ITI Browser Arcade changelog
 
+## v0.3.9 — 2026-12-18
+
+- Moved Mini Royale: Nations to links under review after founder reported a failed launch; removed from active catalog and playtest selector.
+- No replacement added pending verification. Live deployment not independently checked.
+
 ## v0.3.8 — 2026-12-18
 
 - Replaced War Brokers with Mini Royale: Nations and Galaxy Commander with Solar System Scope, an interactive educational space sandbox.
