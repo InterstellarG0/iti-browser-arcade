@@ -1,5 +1,10 @@
 # ITI Browser Arcade changelog
 
+## v0.3.7 — 2026-12-18
+
+- Replaced Stargrip with Galaxy Commander in Space and the playtest selector; retained fleet illustration.
+- Verified destination description; gameplay and live deployment remain untested.
+
 ## v0.3.6 — 2026-12-18
 
 - Replaced Space Explorer Simulator with Astro Race, a spacecraft racing game, in the Space category and playtest selector.
