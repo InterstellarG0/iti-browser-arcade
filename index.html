@@ -14,6 +14,7 @@
 .featured .game-art{max-width:540px;aspect-ratio:2.4}
 meter::-webkit-meter-optimum-value,meter::-webkit-meter-suboptimum-value,meter::-webkit-meter-even-less-good-value{background:var(--gold)}
 meter::-moz-meter-bar{background:var(--gold)}
+.fps-art{display:grid;place-items:center;background:radial-gradient(circle at center,transparent 0 24%,#f4c76d55 24.5% 25%,transparent 25.5% 39%,#ff777944 39.5% 40%,transparent 40.5%),linear-gradient(135deg,#291517,#0c0c0e);border:1px solid var(--line);text-align:center}.fps-art::before{display:none}.fps-art span{color:var(--gold);font:750 1.2rem ui-monospace,monospace;background:#0c0c0ecc;padding:8px 12px}
 </style>
 </head>
 <body>
@@ -33,7 +34,7 @@ meter::-moz-meter-bar{background:var(--gold)}
 </section>
 <section aria-labelledby="catalog-title">
 <h2 id="catalog-title">Game catalog</h2>
-<p class="muted">These external pages were reviewed for signs of a game. Gameplay and controller support still need a laptop test. Some ports use your own game files. Card art is illustrated.</p>
+<p class="muted">These external pages were reviewed for signs of a game. Gameplay and controller support still need a laptop test. Some ports use your own game files. Card art is illustrated or uses ITI title graphics. Online games may include chat, ads or purchases; review suitability before youth sessions.</p>
 <div class="tools">
 <label>Search<input id="query" type="search" placeholder="Search titles"></label>
 <label>Category<select id="category"><option>All categories</option><option>Shooters</option><option>Open world / other</option><option>Racing</option></select></label>
@@ -101,6 +102,12 @@ const catalog = [
   ["PolyTrack","Racing","https://www.kodub.com/apps/polytrack","listed","Stunt tracks, time trials and a track editor. Keyboard controls documented."],
   ["Narrow One","Shooters","https://narrow.one/","listed","5v5 capture-the-flag archery with squad mode. The developer lists gamepad and touch support."],
   ["War Brokers","Shooters","https://warbrokers.io/signin.php","listed","Online first-person shooter with team modes and vehicles. Opens the official sign-in page. Keyboard and mouse."],
+  ["Krunker","Shooters","https://krunker.io/","listed","Fast arena FPS. Page exposes game UI and an error message; launch needs testing."],
+  ["Shell Shockers","Shooters","https://shellshock.io/","listed","Cartoon egg arena FPS. Gamepad support documented by CrazyGames; untested here."],
+  ["Venge.io","Shooters","https://venge.io/","listed","Hero-based objective shooter with community maps."],
+  ["Kirka.io","Shooters","https://kirka.io/","listed","Block-style arena FPS and parkour. JavaScript required."],
+  ["Deadshot.io","Shooters","https://deadshot.io/","listed","Competitive online arena FPS. Match launch untested."],
+  ["Bullet Force","Shooters","https://www.crazygames.com/game/bullet-force-multiplayer","listed","Desktop browser military FPS with online modes and bot practice. Hosted by CrazyGames."],
   ["Diablo — full game","Open world / other","https://johnimril.github.io/diablo_web/","files","The full game requires DIABDAT.MPQ from your own copy. The free demo is listed above."],
   ["Halo CE / Combat Lab","Shooters","https://mitchellhynes.com/combat-lab/","files","Requires an XISO from your own original Xbox Halo CE disc. The site lists browser multiplayer."],
   ["Halo CE mobile","Shooters","https://hcemobile.com/","files","Choose Continue in the browser and bring your own verified Xbox ISO or XISO. Online multiplayer requires an account."]
@@ -151,11 +158,15 @@ function renderCards(rows, container) {
       const tile = originalArt.get(name);
       art.style.setProperty('--art-x', `${(tile % 4) * 100 / 3}%`);
       art.style.setProperty('--art-y', `${Math.floor(tile / 4) * 50}%`);
-    } else {
+    } else if (newArt.includes(name)) {
       const tile = newArt.indexOf(name);
       art.classList.add('new-art');
       art.style.setProperty('--art-x', `${(tile % 2) * 100}%`);
       art.style.setProperty('--art-y', `${Math.floor(tile / 2) * 100}%`);
+    }
+    if (!originalArt.has(name) && !newArt.includes(name)) {
+      art.classList.add('fps-art');
+      element('span', name, art);
     }
     element('span', group, card, 'badge');
     element('h3', name, card);
