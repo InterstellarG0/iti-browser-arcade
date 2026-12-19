@@ -1,5 +1,11 @@
 # ITI Browser Arcade changelog
 
+## v0.3.4 — 2026-12-18
+
+- Replaced six FPS title placeholders with individual original vector illustrations, embedded locally without third-party image dependencies.
+- Preserved the 16:9 thumbnail layout, existing artwork, brand palette and game order.
+- Illustrations are not official gameplay screenshots. Live visual verification remains pending.
+
 ## v0.3.3 — 2026-12-18
 
 - Added Krunker, Shell Shockers, Venge.io, Kirka.io, Deadshot.io and Bullet Force to Shooters and the playtest selector.
