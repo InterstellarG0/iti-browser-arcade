@@ -1,5 +1,10 @@
 # ITI Browser Arcade changelog
 
+## v0.3.6 — 2026-12-18
+
+- Replaced Space Explorer Simulator with Astro Race, a spacecraft racing game, in the Space category and playtest selector.
+- Reused the original spacecraft illustration. Third-party game page identified; gameplay and live deployment remain untested.
+
 ## v0.3.5 — 2026-12-18
 
 - Added Starblast, Space Explorer Simulator and Stargrip with original embedded space illustrations.
