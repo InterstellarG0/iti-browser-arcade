@@ -1,5 +1,11 @@
 # ITI Browser Arcade changelog
 
+## v0.3.5 — 2026-12-18
+
+- Added Starblast, Space Explorer Simulator and Stargrip with original embedded space illustrations.
+- Added Space category and integrated all three titles into search and the Kit 001 playtest selector.
+- Reviewed developer descriptions; live gameplay, hardware compatibility and deployment remain untested.
+
 ## v0.3.4 — 2026-12-18
 
 - Replaced six FPS title placeholders with individual original vector illustrations, embedded locally without third-party image dependencies.
