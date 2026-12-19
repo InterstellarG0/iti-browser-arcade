@@ -1,5 +1,10 @@
 # ITI Browser Arcade changelog
 
+## v0.3.8 — 2026-12-18
+
+- Replaced War Brokers with Mini Royale: Nations and Galaxy Commander with Solar System Scope, an interactive educational space sandbox.
+- Updated catalog and playtest selector; reused category illustrations. Destination availability, gameplay and live deployment remain unverified.
+
 ## v0.3.7 — 2026-12-18
 
 - Replaced Stargrip with Galaxy Commander in Space and the playtest selector; retained fleet illustration.
