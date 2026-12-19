@@ -1,5 +1,12 @@
 # ITI Browser Arcade changelog
 
+## v0.3.3 — 2026-12-18
+
+- Added Krunker, Shell Shockers, Venge.io, Kirka.io, Deadshot.io and Bullet Force to Shooters and the playtest selector.
+- Added red, black and gold title graphics for new cards without sprite artwork; preserved existing illustrations and Halo ordering.
+- Checked new destination page identity via web retrieval; gameplay, multiplayer, controller support and existing destination rechecks remain pending. Krunker exposes an error message in retrieved markup.
+- Added a youth-session suitability reminder for external online games.
+
 ## v0.3.2 — 2026-12-14
 
 - Replaced the War Brokers itch.io destination with https://warbrokers.io/signin.php and noted the sign-in step on its card. Gameplay not independently retested.
